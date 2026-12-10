@@ -1,0 +1,1 @@
+{"t":"2026-12-10T10:00:17Z","results":{"api":{"ok":true,"ms":857,"code":200},"website":{"ok":true,"ms":725,"code":200},"mx":{"ok":false,"error":"ETIMEDOUT","ms":252,"retried":true}}}
