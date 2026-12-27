@@ -2,3 +2,4 @@
 {"t":"2026-12-27T07:57:16Z","results":{"api":{"ok":true,"ms":1041,"code":200},"website":{"ok":true,"ms":912,"code":200},"mx":{"ok":true,"ms":883}}}
 {"t":"2026-12-27T15:13:20Z","results":{"api":{"ok":true,"ms":461,"code":200},"website":{"ok":true,"ms":423,"code":200},"mx":{"ok":true,"ms":487}}}
 {"t":"2026-12-27T19:50:56Z","results":{"api":{"ok":true,"ms":458,"code":200},"website":{"ok":true,"ms":423,"code":200},"mx":{"ok":true,"ms":581}}}
+{"t":"2026-12-27T23:23:02Z","results":{"api":{"ok":true,"ms":722,"code":200},"website":{"ok":true,"ms":714,"code":200},"mx":{"ok":false,"error":"ETIMEDOUT","ms":252,"retried":true}}}
