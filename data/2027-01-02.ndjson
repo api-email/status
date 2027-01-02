@@ -1,3 +1,4 @@
 {"t":"2027-01-02T00:35:36Z","results":{"api":{"ok":true,"ms":548,"code":200},"website":{"ok":true,"ms":541,"code":200},"mx":{"ok":true,"ms":518}}}
 {"t":"2027-01-02T07:05:44Z","results":{"api":{"ok":true,"ms":407,"code":200},"website":{"ok":true,"ms":449,"code":200},"mx":{"ok":true,"ms":440}}}
 {"t":"2027-01-02T14:25:29Z","results":{"api":{"ok":true,"ms":570,"code":200},"website":{"ok":true,"ms":534,"code":200},"mx":{"ok":true,"ms":595}}}
+{"t":"2027-01-02T19:36:13Z","results":{"api":{"ok":true,"ms":812,"code":200},"website":{"ok":true,"ms":651,"code":200},"mx":{"ok":false,"error":"ETIMEDOUT","ms":252,"retried":true}}}
